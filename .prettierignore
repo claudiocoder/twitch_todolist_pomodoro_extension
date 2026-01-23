@@ -1,0 +1,13 @@
+
+dist/
+node_modules/
+.vscode/
+*.log
+
+.DS_Store
+.prettierrc
+.prettierignore
+
+
+package.json
+package-lock.json
